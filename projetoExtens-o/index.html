@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segurança Digital para Idosos</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+  <div class="container">
+    <h1>Segurança Digital</h1>
+
+    <div class="menu-toggle" id="menuToggle">
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+
+    <nav id="navMenu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#dicas">Dicas</a></li>
+        <li><a href="#glossario">Dicionário</a></li> 
+        <li><a href="#quiz">Quiz</a></li> 
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Sua Segurança em Primeiro Lugar</h2>
+      <p>Aprenda a navegar na internet sem medo. Proteja seus dados e evite golpes com nossas dicas simples.</p>
+      <button id="btnDicas" class="cta-button">Ver Dicas Essenciais</button>
+    </div>
+  </section>
+
+  <section class="pix-alert">
+    <div class="container">
+      <h3>🚨 ALERTA URGENTE: Golpe do PIX e WhatsApp</h3>
+      <p>Se alguém (mesmo um familiar) pedir dinheiro urgente pelo WhatsApp, <strong>PARE TUDO</strong> e <strong>LIGUE PARA A PESSOA POR CHAMADA DE VIDEO</strong> antes de transferir. Criminosos clonam fotos e perfis para enganar você.</p>
+    </div>
+  </section>
+
+  <section id="checklist" class="section checklist-section">
+    <div class="container">
+      <h2>Vai fazer um PIX ou Pagamento?</h2>
+      <p class="subtitle">Pare! Marque os itens abaixo antes de confirmar qualquer envio de dinheiro.</p>
+      
+      <div class="checklist-container">
+        <label class="checklist-item">
+          <input type="checkbox" class="security-check">
+          <span class="checkmark"></span>
+          Conheço pessoalmente quem vai receber o dinheiro?
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="security-check">
+          <span class="checkmark"></span>
+          Se foi um pedido urgente (filho/neto), eu liguei para confirmar a voz?
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="security-check">
+          <span class="checkmark"></span>
+          O site tem o cadeado (https) e não é um link estranho de SMS?
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="security-check">
+          <span class="checkmark"></span>
+          Não estou sendo pressionado a pagar "agora ou perco a chance"?
+        </label>
+
+        <div id="checklist-result" class="checklist-result neutral">
+          <span class="icon">⚠️</span>
+          <span class="text">Aguardando verificação... Não pague ainda!</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dicas" class="section">
+    <h2>Principais Dicas</h2>
+    <div class="dicas-container">
+      <div class="dica">
+        <h3>1. Links Estranhos</h3>
+        <p>Não clique em links azulados recebidos por SMS ou WhatsApp de números que você não conhece.</p>
+      </div>
+      <div class="dica">
+        <h3>2. O Cadeado</h3>
+        <p>Sites seguros (de bancos e lojas) geralmente começam com <strong>https://</strong> e têm um cadeado ao lado do endereço.</p>
+      </div>
+      <div class="dica">
+        <h3>3. Senhas Secretas</h3>
+        <p>Nunca compartilhe senhas. O banco nunca ligará pedindo sua senha ou códigos do celular.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="glossario" class="section glossario-section">
+    <h2>Dicionário Digital</h2>
+    <p class="subtitle">Clique nos termos para entender o que significam.</p>
+    <div class="glossario-container">
+      <details>
+        <summary>Link</summary>
+        <p>É um endereço clicável que leva você para uma página da internet, como um site, vídeo, arquivo ou rede social. É como um “caminho” para acessar algo online.</p>
+      </details>
+      <details>
+        <summary>Phishing</summary>
+        <p>E um tipo de golpe em que criminosos fingem ser empresas ou pessoas confiáveis (como bancos ou lojas) para enganar você e roubar senhas, cartões ou outras informações, geralmente usando.</p>
+      </details>
+      <details>
+        <summary>Spam</summary>
+        <p>São mensagens indesejadas que chegam sem a sua permissão, geralmente em grande quantidade. Podem ser propagandas, golpes ou apenas conteúdo irritante que lota sua caixa de entrada.</p>
+      </details>
+      <details>
+        <summary>Fake News</summary>
+        <p>São notícias falsas criadas para enganar, manipular opiniões ou gerar pânico. Elas parecem reais, mas trazem informações mentirosas ou distorcidas e se espalham muito rápido, principalmente na internet.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="quiz" class="section quiz-section">
+    <h2>Teste Seus Conhecimentos</h2>
+    <p>Clique na resposta que você acha correta:</p>
+    
+    <div class="quiz-container">
+      
+      <div class="quiz-wrapper"> 
+        <div class="quiz-card">
+          <h4>O banco ligou pedindo sua senha. O que fazer?</h4>
+          <button class="quiz-btn wrong" onclick="checkAnswer(this, false, 'q1')">Passar a senha</button>
+          <button class="quiz-btn correct" onclick="checkAnswer(this, true, 'q1')">Desligar imediatamente</button>
+          <p class="feedback"></p>
+        </div>
+        <div class="quiz-explanation">
+          <h3></h3> <p class="explanation-text"></p>
+        </div>
+      </div>
+
+      <div class="quiz-wrapper">
+        <div class="quiz-card">
+          <h4>Você ganhou um prêmio "surpresa" no WhatsApp. É verdade?</h4>
+          <button class="quiz-btn correct" onclick="checkAnswer(this, true, 'q2')">Provavelmente é golpe</button>
+          <button class="quiz-btn wrong" onclick="checkAnswer(this, false, 'q2')">Sim, vou resgatar!</button>
+          <p class="feedback"></p>
+        </div>
+        <div class="quiz-explanation">
+          <h3></h3> <p class="explanation-text"></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="emergencia-section">
+    <div class="container">
+      <h2>Acha que caiu em um golpe?</h2>
+      <button class="btn-emergencia">Clique aqui para saber o que fazer</button>
+      
+      <div id="passos-emergencia" class="passos-ocultos">
+        <button class="btn-fechar-emergencia" aria-label="Fechar">X</button>
+        <ol>
+          <li><strong>Mantenha a calma.</strong> Não apague as mensagens.</li>
+          <li><strong>Avise seu banco imediatamente</strong> para tentar bloquear o dinheiro.</li>
+          <li><strong>Faça um Boletim de Ocorrência</strong> (pode ser online na delegacia do seu estado).</li>
+          <li>Avise familiares para que não caiam em pedidos falsos em seu nome.</li>
+        </ol>
+        
+        <div class="link-oficial-container">
+          <p>Ainda tem dúvidas?</p>
+          <a href="https://cartilha.cert.br/" target="_blank" class="btn-link-oficial">
+            Acesse o Guia Oficial de Segurança (Gov.br)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" class="section">
+    <h2>Assista e Aprenda</h2>
+    <div class="videos-container">
+      <iframe width="360" height="215" src="https://www.youtube.com/embed/N-JxmrzkplA" title="Segurança Digital para Idosos" frameborder="0" allowfullscreen></iframe>
+      <iframe width="360" height="215" src="https://www.youtube.com/embed/9fNHAD7ZDL4" title="Golpes Digitais: como se proteger" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+  <footer>
+    <p>© 2025 Projeto de Extensão - Segurança Digital para Idosos</p>
+  </footer>
+</body>
+</html>
